@@ -31,3 +31,5 @@ z = gcd_rec(a,b)
 # gcd_sub, gcd_mod, gcd_rec을 각각 호출하여, x, y, z에 리턴값을 저장한다
 
 print(x, y, z)
+
+print("hello")
